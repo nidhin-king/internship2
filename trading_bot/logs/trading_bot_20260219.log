@@ -1,0 +1,46 @@
+2026-02-19 14:55:16 | ERROR    | trading_bot | Error: --price is required for LIMIT orders
+2026-02-19 14:55:16 | INFO     | trading_bot | Order request: {'symbol': 'INVALID', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None}
+2026-02-19 14:55:16 | INFO     | trading_bot | API Request: POST /fapi/v1/order | params: {'symbol': 'INVALID', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1771493116747}
+2026-02-19 14:55:17 | INFO     | trading_bot | API Response: status=401, body={"code":-2014,"msg":"API-key format invalid."}
+2026-02-19 14:55:17 | ERROR    | trading_bot | API error: code=-2014, msg=API-key format invalid.
+2026-02-19 14:55:17 | ERROR    | trading_bot | API error: API-key format invalid.
+2026-02-19 14:55:17 | ERROR    | trading_bot | Error code: -2014
+2026-02-19 15:21:06 | ERROR    | trading_bot | API credentials not found. Set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+  Example (PowerShell): $env:BINANCE_API_KEY='your_key'; $env:BINANCE_API_SECRET='your_secret'
+  Example (Bash): export BINANCE_API_KEY='your_key' BINANCE_API_SECRET='your_secret'
+2026-02-19 15:21:38 | INFO     | trading_bot | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None}
+2026-02-19 15:21:38 | INFO     | trading_bot | API Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1771494698364}
+2026-02-19 15:21:38 | INFO     | trading_bot | API Response: status=400, body={"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-02-19 15:21:38 | ERROR    | trading_bot | API error: code=-1021, msg=Timestamp for this request is outside of the recvWindow.
+2026-02-19 15:21:38 | ERROR    | trading_bot | API error: Timestamp for this request is outside of the recvWindow.
+2026-02-19 15:21:38 | ERROR    | trading_bot | Error code: -1021
+2026-02-19 15:21:58 | INFO     | trading_bot | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'price': None}
+2026-02-19 15:21:58 | INFO     | trading_bot | API Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'timestamp': 1771494718726, 'recvWindow': 60000}
+2026-02-19 15:21:59 | INFO     | trading_bot | API Response: status=400, body={"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-19 15:21:59 | ERROR    | trading_bot | API error: code=-4164, msg=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-19 15:21:59 | ERROR    | trading_bot | API error: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-19 15:21:59 | ERROR    | trading_bot | Error code: -4164
+2026-02-19 15:22:16 | INFO     | trading_bot | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'price': None}
+2026-02-19 15:22:16 | INFO     | trading_bot | API Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT', 'timestamp': 1771494736678, 'recvWindow': 60000}
+2026-02-19 15:22:17 | INFO     | trading_bot | API Response: status=200, body={"orderId":12387702701,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"gNhJeyUGIachurC0zLxhfA","price":"0.00","avgPrice":"66761.90000","origQty":"0.002","executedQty":"0.002","cumQty":"0.002","cumQuote":"133.52380","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":
+2026-02-19 15:22:17 | ERROR    | trading_bot | Unexpected error: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>
+Traceback (most recent call last):
+  File "C:\Users\91948\trading_bot\cli.py", line 136, in main
+    print("\n✓ SUCCESS - Order placed successfully\n")
+  File "C:\Users\91948\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>
+2026-02-19 18:27:46 | ERROR    | trading_bot | API credentials not found. Set BINANCE_API_KEY and BINANCE_API_SECRET:
+  Option 1: Create a .env file in the project root with:
+    BINANCE_API_KEY=your_key
+    BINANCE_API_SECRET=your_secret
+  Option 2: Environment variables (PowerShell): $env:BINANCE_API_KEY='key'; $env:BINANCE_API_SECRET='secret'
+2026-02-19 18:50:36 | ERROR    | trading_bot | API credentials not found. Set BINANCE_API_KEY and BINANCE_API_SECRET:
+  Option 1: Create a .env file in the project root with:
+    BINANCE_API_KEY=your_key
+    BINANCE_API_SECRET=your_secret
+  Option 2: Environment variables (PowerShell): $env:BINANCE_API_KEY='key'; $env:BINANCE_API_SECRET='secret'
+2026-02-19 18:51:15 | INFO     | trading_bot | Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'price': None}
+2026-02-19 18:51:15 | INFO     | trading_bot | API Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002', 'newOrderRespType': 'RESULT', 'timestamp': 1771507275063, 'recvWindow': 60000}
+2026-02-19 18:51:16 | INFO     | trading_bot | API Response: status=200, body={"orderId":12391515860,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"2quwjF9Akf7RWlhotfXi4a","price":"0.00","avgPrice":"66178.70000","origQty":"0.002","executedQty":"0.002","cumQty":"0.002","cumQuote":"132.35740","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":

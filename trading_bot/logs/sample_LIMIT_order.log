@@ -1,0 +1,3 @@
+2025-02-19 14:31:22 | INFO     | trading_bot | Order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '100000'}
+2025-02-19 14:31:22 | INFO     | trading_bot | API Request: POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '100000', 'timeInForce': 'GTC', 'newOrderRespType': 'RESULT', 'timestamp': 1739871082123}
+2025-02-19 14:31:22 | INFO     | trading_bot | API Response: status=200, body={"orderId":12345679,"clientOrderId":"def456uvw","symbol":"BTCUSDT","status":"NEW","side":"SELL","type":"LIMIT","origQty":"0.001","executedQty":"0","avgPrice":"0.00000","price":"100000","timeInForce":"GTC","updateTime":1739871082200}
